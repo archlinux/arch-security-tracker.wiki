@@ -1,7 +1,0 @@
-## Tests
-
-
-## Coding Style
-
-
-## Git
