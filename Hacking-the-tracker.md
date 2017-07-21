@@ -1,5 +1,3 @@
-# Hacking the tracker
-
 ## Tests
 
 
